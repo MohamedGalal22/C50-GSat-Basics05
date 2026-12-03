@@ -154,10 +154,16 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q18
-            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
-            int genreNumber = 1;
-            Genre gener = (Genre)genreNumber;
-            Console.WriteLine(gener);
+            ////Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            //int genreNumber = 1;
+            //Genre gener = (Genre)genreNumber;
+            //Console.WriteLine(gener);
+            #endregion
+
+            #region Q19
+            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+            Genre genre = Genre.Fiction;
+            Console.WriteLine(genre.ToString());
             #endregion
         }
     }
