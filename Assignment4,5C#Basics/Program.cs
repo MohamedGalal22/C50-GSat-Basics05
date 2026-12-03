@@ -102,9 +102,15 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q11
-            //Using the PrintBookInfo method from the question above, call it by naming the
-            // parameters, passing pages before title
-            Book.PrintBookInfo(pages: 400, title: "SQL");
+            ////Using the PrintBookInfo method from the question above, call it by naming the
+            //// parameters, passing pages before title
+            //Book.PrintBookInfo(pages: 400, title: "SQL");
+            #endregion
+
+            #region Q12
+            //Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+            // Call it with three book titles.
+            Book.PrintAllTitles("Clean Code", "Design Patterns", "OOP");
             #endregion
         }
     }

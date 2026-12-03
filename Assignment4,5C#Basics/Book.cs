@@ -52,4 +52,12 @@ internal class Book
     {
         Console.WriteLine($"Title : {title}, Pages : {pages}");
     }
+
+    public static void PrintAllTitles(params string[] titles)
+    {
+        foreach (var title in titles)
+        {
+            Console.WriteLine(title);
+        }
+    }
 }
