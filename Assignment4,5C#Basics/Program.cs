@@ -1,4 +1,5 @@
-﻿using System.Drawing;
+﻿using Microsoft.VisualBasic;
+using System.Drawing;
 using System.Reflection;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
@@ -167,10 +168,24 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q20
-            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
-            string genreText = "Science";
-            Genre genre = Enum.Parse<Genre>(genreText);
-            Console.WriteLine(genre);
+            ////Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
+            //string genreText = "Science";
+            //Genre genre = Enum.Parse<Genre>(genreText);
+            //Console.WriteLine(genre);
+            #endregion
+
+            #region Q21
+            //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+            // attempt the conversion.Print "Unknown genre" if it fails.
+            string genreText = "Mystery";
+            if (Enum.TryParse(genreText,out Genre genre))
+            {
+                Console.WriteLine(genre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
             #endregion
         }
     }
