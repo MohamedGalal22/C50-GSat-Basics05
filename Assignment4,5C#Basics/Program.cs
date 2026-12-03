@@ -131,10 +131,18 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q15
-            //Add a public string Title; field to Book. Set it and print it from Main.
+            ////Add a public string Title; field to Book. Set it and print it from Main.
+            //Book book = new Book();
+            //book.Title = "OOP";
+            //Console.WriteLine(book.Title);
+            #endregion
+
+            #region Q16
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            // assign it Genre.Science, and print it.
             Book book = new Book();
-            book.Title = "OOP";
-            Console.WriteLine(book.Title);
+            book.Genre = Genre.Science;
+            Console.WriteLine(book.Genre);
             #endregion
         }
     }

@@ -10,6 +10,8 @@ internal class Book
 
     public string Title = "UnKnown";
 
+    public Genre Genre { get; set; }
+
     public static void PrintWelcomeMessage()
     {
         Console.WriteLine("Welcome to the Library!");
