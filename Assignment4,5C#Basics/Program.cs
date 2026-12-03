@@ -116,11 +116,18 @@ namespace Assignment4_5C_Basics
             // ------ Assignment 5 ------
 
             #region Q13
-            //Add a private string password = "secret"; field to a Book class. Try to print it from Main
-            // (outside the class). What happens, and why?
+            ////Add a private string password = "secret"; field to a Book class. Try to print it from Main
+            //// (outside the class). What happens, and why?
+            //Book book = new Book();
+            ////book.password;  ==> Error
+            //// Why: The password field is private, so it cannot be accessed from outside the Book class.
+            #endregion
+
+            #region Q14
+            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
             Book book = new Book();
-            //book.password;  ==> Error
-            // Why: The password field is private, so it cannot be accessed from outside the Book class.
+            Console.WriteLine(book.copiesInStock);
+            // Yes, it compiles and prints 5 because Book and Main are located within the same assembly (project).
             #endregion
         }
     }
