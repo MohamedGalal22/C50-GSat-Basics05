@@ -8,6 +8,8 @@ internal class Book
 
     internal int copiesInStock = 5;
 
+    public string Title = "UnKnown";
+
     public static void PrintWelcomeMessage()
     {
         Console.WriteLine("Welcome to the Library!");

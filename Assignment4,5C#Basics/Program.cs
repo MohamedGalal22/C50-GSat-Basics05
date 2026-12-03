@@ -124,10 +124,17 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q14
-            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
+            ////Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
+            //// Yes, it compiles and prints 5 because Book and Main are located within the same assembly (project).
+            #endregion
+
+            #region Q15
+            //Add a public string Title; field to Book. Set it and print it from Main.
             Book book = new Book();
-            Console.WriteLine(book.copiesInStock);
-            // Yes, it compiles and prints 5 because Book and Main are located within the same assembly (project).
+            book.Title = "OOP";
+            Console.WriteLine(book.Title);
             #endregion
         }
     }
