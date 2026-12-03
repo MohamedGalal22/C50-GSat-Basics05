@@ -4,6 +4,7 @@ namespace Assignment4_5C_Basics;
 
 internal class Book
 {
+    private string password = "secret";
     public static void PrintWelcomeMessage()
     {
         Console.WriteLine("Welcome to the Library!");

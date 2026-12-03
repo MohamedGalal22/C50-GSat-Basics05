@@ -108,9 +108,19 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q12
-            //Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
-            // Call it with three book titles.
-            Book.PrintAllTitles("Clean Code", "Design Patterns", "OOP");
+            ////Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+            //// Call it with three book titles.
+            //Book.PrintAllTitles("Clean Code", "Design Patterns", "OOP");
+            #endregion
+
+            // ------ Assignment 5 ------
+
+            #region Q13
+            //Add a private string password = "secret"; field to a Book class. Try to print it from Main
+            // (outside the class). What happens, and why?
+            Book book = new Book();
+            //book.password;  ==> Error
+            // Why: The password field is private, so it cannot be accessed from outside the Book class.
             #endregion
         }
     }
