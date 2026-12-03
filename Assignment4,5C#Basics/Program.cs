@@ -28,9 +28,20 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q04
-            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with
-            // "Clean Code".
-            Book.PrintBookTitle("Clean Code"); 
+            ////Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with
+            //// "Clean Code".
+            //Book.PrintBookTitle("Clean Code"); 
+            #endregion
+
+            #region Q05
+            //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+            // int pages = 400; and print pages afterward. What do you expect to see, and why? 
+            int pages = 400;
+            Console.WriteLine(pages); // 400
+            Book.AddBonusPages(pages); // 450
+            Console.WriteLine(pages); // 400
+            // Why: The method adds 50 to the local parameter 'pages',
+            //   but this does not affect the original 'pages' variable in Main (pass by value).
             #endregion
         }
     }

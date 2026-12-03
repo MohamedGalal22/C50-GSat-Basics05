@@ -13,4 +13,9 @@ internal class Book
     {
         Console.WriteLine("Book title: " + title);
     }
+
+    public static void AddBonusPages(int pages)
+    {
+        pages += 50;
+    }
 }
