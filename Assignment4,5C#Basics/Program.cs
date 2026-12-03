@@ -161,9 +161,16 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q19
-            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
-            Genre genre = Genre.Fiction;
-            Console.WriteLine(genre.ToString());
+            ////Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+            //Genre genre = Genre.Fiction;
+            //Console.WriteLine(genre.ToString());
+            #endregion
+
+            #region Q20
+            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
+            string genreText = "Science";
+            Genre genre = Enum.Parse<Genre>(genreText);
+            Console.WriteLine(genre);
             #endregion
         }
     }
