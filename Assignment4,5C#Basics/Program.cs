@@ -69,12 +69,28 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q08
-            //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
-            // new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward.
-            double[] prices = { 25.5, 40.0 };
-            Book.ReplaceArray(ref prices);
-            Console.WriteLine(prices.Length); // 3
-            // Why: The method uses the ref keyword, which allows it to replace the original array with a new one.
+            ////Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+            //// new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward.
+            //double[] prices = { 25.5, 40.0 };
+            //Book.ReplaceArray(ref prices);
+            //Console.WriteLine(prices.Length); // 3
+            //// Why: The method uses the ref keyword, which allows it to replace the original array with a new one.
+            #endregion
+
+            #region Q09
+            //Write a method bool TryGetPrice(string title, out double price) that returns true and sets
+            // price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it
+            // and print the price if found
+            double price;
+            bool found = Book.TryGetPrice("Clean Code", out price);
+            if (found)
+            {
+                Console.WriteLine("Price is found = " + price);
+            }
+            else
+            {
+                Console.WriteLine("Price not found");
+            }
             #endregion
         }
     }
