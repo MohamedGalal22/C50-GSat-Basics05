@@ -22,9 +22,15 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q03
-            //Write a method called PrintWelcomeMessage that takes no parameters and prints
-            // "Welcome to the Library!".Call it from Main.
-            Book.PrintWelcomeMessage(); 
+            ////Write a method called PrintWelcomeMessage that takes no parameters and prints
+            //// "Welcome to the Library!".Call it from Main.
+            //Book.PrintWelcomeMessage(); 
+            #endregion
+
+            #region Q04
+            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with
+            // "Clean Code".
+            Book.PrintBookTitle("Clean Code"); 
             #endregion
         }
     }

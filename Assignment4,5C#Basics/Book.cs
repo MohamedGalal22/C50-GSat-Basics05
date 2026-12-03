@@ -8,4 +8,9 @@ internal class Book
     {
         Console.WriteLine("Welcome to the Library!");
     }
+
+    public static void PrintBookTitle(string title)
+    {
+        Console.WriteLine("Book title: " + title);
+    }
 }
