@@ -34,14 +34,26 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q05
-            //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
-            // int pages = 400; and print pages afterward. What do you expect to see, and why? 
-            int pages = 400;
-            Console.WriteLine(pages); // 400
-            Book.AddBonusPages(pages); // 450
-            Console.WriteLine(pages); // 400
-            // Why: The method adds 50 to the local parameter 'pages',
-            //   but this does not affect the original 'pages' variable in Main (pass by value).
+            ////Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+            //// int pages = 400; and print pages afterward. What do you expect to see, and why? 
+            //int pages = 400;
+            //Console.WriteLine(pages); // 400
+            //Book.AddBonusPages(pages); // 450
+            //Console.WriteLine(pages); // 400
+            //// Why: The method adds 50 to the local parameter 'pages',
+            ////   but this does not affect the original 'pages' variable in Main (pass by value).
+            #endregion
+
+            #region Q06
+            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it
+            // with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to
+            // see, and why? 
+            double[] prices = { 25.5, 40.0 };
+            Console.WriteLine(prices[0]); // 25.5
+            Book.ApplyDiscount(prices); // 20.5
+            Console.WriteLine(prices[0]); // 20.5
+            // Why: The method modifies the contents of the array, which is a reference type,
+            // so the change is reflected in the original array.
             #endregion
         }
     }
