@@ -78,19 +78,26 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q09
-            //Write a method bool TryGetPrice(string title, out double price) that returns true and sets
-            // price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it
-            // and print the price if found
-            double price;
-            bool found = Book.TryGetPrice("Clean Code", out price);
-            if (found)
-            {
-                Console.WriteLine("Price is found = " + price);
-            }
-            else
-            {
-                Console.WriteLine("Price not found");
-            }
+            ////Write a method bool TryGetPrice(string title, out double price) that returns true and sets
+            //// price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it
+            //// and print the price if found
+            //double price;
+            //bool found = Book.TryGetPrice("Clean Code", out price);
+            //if (found)
+            //{
+            //    Console.WriteLine("Price is found = " + price);
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Price not found");
+            //}
+            #endregion
+
+            #region Q10
+            //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call
+            // it once with only a title, and once passing both a title and pages.
+            Book.PrintBookInfo("OOP");
+            Book.PrintBookInfo("Design Patterns", 400);
             #endregion
         }
     }

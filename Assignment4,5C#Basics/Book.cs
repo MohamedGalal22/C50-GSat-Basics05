@@ -47,4 +47,9 @@ internal class Book
             return false;
         }
     }
+
+    public static void PrintBookInfo(string title, int pages = 300)
+    {
+        Console.WriteLine($"Title : {title}, Pages : {pages}");
+    }
 }
