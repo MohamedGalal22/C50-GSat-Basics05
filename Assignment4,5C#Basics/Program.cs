@@ -1,4 +1,5 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+﻿using System.Drawing;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Assignment4_5C_Basics
 {
@@ -57,14 +58,23 @@ namespace Assignment4_5C_Basics
             #endregion
 
             #region Q07
-            //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
-            // Call it and print pages afterward. How is the result different from question 5 ? 
-            int pages = 400;
-            Console.WriteLine(pages); // 400
-            Book.AddBonusPagesByRef(ref pages); // 450
-            Console.WriteLine(pages); // 450
-            // Why: The method uses the ref keyword, which allows it to modify the original variable in Main,
-            //  so the change is reflected in the original 'pages' variable.
+            ////Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+            //// Call it and print pages afterward. How is the result different from question 5 ? 
+            //int pages = 400;
+            //Console.WriteLine(pages); // 400
+            //Book.AddBonusPagesByRef(ref pages); // 450
+            //Console.WriteLine(pages); // 450
+            //// Why: The method uses the ref keyword, which allows it to modify the original variable in Main,
+            ////  so the change is reflected in the original 'pages' variable.
+            #endregion
+
+            #region Q08
+            //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+            // new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward.
+            double[] prices = { 25.5, 40.0 };
+            Book.ReplaceArray(ref prices);
+            Console.WriteLine(prices.Length); // 3
+            // Why: The method uses the ref keyword, which allows it to replace the original array with a new one.
             #endregion
         }
     }

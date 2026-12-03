@@ -28,4 +28,9 @@ internal class Book
     {
         pages += 50;
     }
+
+    public static void ReplaceArray(ref double[] prices)
+    {
+        prices = new double[] { 10.0, 12.5, 15.0 };
+    }
 }
